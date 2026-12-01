@@ -42,4 +42,3 @@ func (s DeclarationSpecification) DeclarationKind(name string) (DeclarationKindS
 	}
 	return DeclarationKindSpec{}, fmt.Errorf("unknown declaration kind %q", name)
 }
-
