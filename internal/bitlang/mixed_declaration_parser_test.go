@@ -75,7 +75,6 @@ func mixedDeclarationTestSpecifications() SpecificationSet {
 	}
 }
 
-
 func TestParseMixedPreprocessedDeclarationsUsesContext(t *testing.T) {
 	specs := SpecificationSet{
 		Properties: PropertySpecification{Version: 1, Axes: []PropertyAxisSpec{{

@@ -38,7 +38,6 @@ func TestDeclarationKindRejectsUnknownName(t *testing.T) {
 	}
 }
 
-
 func TestLoadDeclarationSpecificationAcceptsContexts(t *testing.T) {
 	data := []byte(`{"version":1,"kinds":[{"name":"field","property_target":"field","terminator":";","layout":["properties","type","name"],"contexts":["member"]}]}`)
 	spec, err := LoadDeclarationSpecification(data)
