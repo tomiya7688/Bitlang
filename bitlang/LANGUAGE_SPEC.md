@@ -31,6 +31,18 @@ many source styles / languages
 
 The goal is not "any code is accepted". The goal is that code may be expressed in many convenient ways **when its meaning can be mapped deterministically into valid Bitlang semantics**.
 
+## Shift-free source notation
+
+Every Bitlang language feature must have an equivalent source notation that can be entered without pressing Shift on both standard JIS and US keyboard layouts, using ordinary text input without editor-specific completion, macros, or key remapping.
+
+Existing symbolic notation remains supported. Shift-free and symbolic forms may be mixed within the same source file and must normalize deterministically to the same semantic representation, with identical safety requirements and runtime behavior and no notation-dependent runtime overhead.
+
+The Shift-free notation must use lowercase ASCII letters, digits, whitespace, and punctuation directly available without Shift on both layouts. Arbitrary literal values must remain representable through Shift-free notation or encoding; user-selected literal contents and identifier spellings are not themselves restricted by this requirement.
+
+Every new source-language feature must satisfy this requirement. Alternative spellings must be specified unambiguously, including their interaction with identifiers, lexical boundaries, and the version-neutral preprocessing envelope. Concrete alternative spellings are defined by the relevant grammar specifications, not by this design principle alone.
+
+Implementation and grammar coverage are tracked in [issue #130](https://github.com/tomiya7688/Bitlang/issues/130).
+
 ## Role of Bitlang in the Bitlang family
 
 Bitlang is the common semantic target of the Bitlang language family.
