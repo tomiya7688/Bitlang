@@ -43,6 +43,14 @@ Every new source-language feature must satisfy this requirement. Alternative spe
 
 Implementation and grammar coverage are tracked in [issue #130](https://github.com/tomiya7688/Bitlang/issues/130).
 
+## Modal-editor-friendly source notation
+
+Bitlang should favor source notation that is easy to edit in modal editors such as Vim and Neovim, without requiring an editor-specific dialect, plugin, or custom key mapping. This is a grammar-design criterion alongside the mandatory Shift-free source notation requirement.
+
+When choosing equivalent source forms, prefer low total keystroke counts, straightforward word- and line-oriented editing, minimal cursor movement, explicit block boundaries, and compatibility with ordinary matching-delimiter motions and text objects where practical. Avoid unnecessary modifier chords and unnecessarily long alternative keywords. Evaluate editing effort as well as initial typing effort.
+
+These preferences must not compromise deterministic parsing, readability, semantic equivalence, or mandatory safety validation. Existing notation remains available. No particular delimiter or alternative spelling is mandated by this principle alone; candidates must be checked for grammatical ambiguity and conflicts with existing syntax.
+
 ## Role of Bitlang in the Bitlang family
 
 Bitlang is the common semantic target of the Bitlang language family.
